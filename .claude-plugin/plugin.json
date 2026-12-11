@@ -2,7 +2,7 @@
   "name": "oslango",
   "displayName": "Oslango",
   "description": "Review your Oslango language study progress and turn it into a practical weekly plan.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": { "name": "Axava Technology" },
   "homepage": "https://oslango.com/features/ai-assistants/claude",
   "privacyPolicyUrl": "https://oslango.com/privacy",
