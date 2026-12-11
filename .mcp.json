@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oslango": {
+      "type": "http",
+      "url": "https://api.oslango.com/mcp/claude"
+    }
+  }
+}
