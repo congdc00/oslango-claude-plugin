@@ -2,10 +2,9 @@
   "name": "oslango",
   "displayName": "Oslango",
   "description": "Review your Oslango language study progress and turn it into a practical weekly plan.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": { "name": "Axava Technology" },
   "homepage": "https://oslango.com/features/ai-assistants/claude",
-  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://oslango.com/privacy",
   "license": "MIT",
   "keywords": ["language-learning", "study-plan", "vocabulary"]
